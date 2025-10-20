@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Living Lab</title>
+    <!-- daisy UI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        background: 'rgba(23, 152, 0, 1)',
+                        greentext: '#179800',
+                        greenbackground: 'rgba(239, 235, 227, 1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/e8731517e3.js" crossorigin="anonymous"></script>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <style>
+        .font-sora {
+            font-family: "Sora", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="font-sora">
+    <!-- header -->
+    <header class="mb-40 bg-greenbackground">
+        <nav class="container mx-auto">
+            <div class="navbar bg-base-100 bg-greenbackground">
+                <div class="navbar-start hidden lg:block">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                            <li><a>Product</a></li>
+                            <li><a>Services</a></li>
+                            <li><a>Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-xl"><img src="images/c2-assets/logo-header.png" alt=""></a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1">
+                        <li><a>Product</a></li>
+                        <li><a>Services</a></li>
+                        <li><a>Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="navbar-end gap-4">
+                    <div class="hidden lg:block space-x-3">
+                        <i class="fa-solid text-2xl fa-magnifying-glass"></i>
+                        <i class="fa-solid text-2xl fa-cart-shopping"></i>
+                        <a class="btn px-6 bg-white border-[#179800] border-2">Login</a>
+                        <a class="btn px-6 text-white bg-background">Register</a>
+                    </div>
+                </div>
+            </div>
+            <div class=" flex flex-row-reverse mx-auto justify-between -mt-10 container lg:hidden">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                        <li><a>Product</a></li>
+                        <li><a>Services</a></li>
+                        <li><a>Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <a class="btn btn-ghost text-xl "><img src="images/c2-assets/logo-header.png" alt=""></a>
+                </div>
+            </div>
+            <hr class="lg:hidden border-[#179800] border">
+            <div class="mx-auto mt-20 mb-20">
+                <h1 class="lg:text-4xl text-3xl font-bold text-center">Freshness <span class="text-[#179800]">You
+                        Can<br>Count</span> On, Prices You’ll Love!</h1>
+                <h6 class="text-gray-400 text-center lg:text-lg text-sm mt-2 mb-2">Shop your daily essentials at
+                    unbeatable prices. From fresh produce to pantry <br>staples, we’ve got you covered every day!</h6>
+                <img class="mx-auto" src="images/c2-assets/hero-vegetables.png " alt="">
+            </div>
+        </nav>
+    </header>
+    <!-- main -->
+    <main class="mx-auto  mb-20">
+        <!-- Services -->
+        <section class="mx-auto mb-36">
+            <h4 class="text-[#179800] text-3xl mb-8 mx-5 container lg:mx-auto md:mx-auto">Services</h4>
+            <div class="flex gap-8 lg:flex-row md:flex-row flex-col container lg:mx-auto md:mx-auto">
+                <div class="card bg-base-100 shadow-xl bg-greenbackground mx-5 lg:mx-auto md:mx-auto">
+                    <figure class="px-10 pt-10">
+                        <img src="images/c2-assets/service.png" alt="Shoes" class="rounded-full p-2 border bg-white" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title">24/7 Services </h2>
+                        <p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt</p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 mx-5 lg:mx-auto shadow-xl bg-greenbackground md:mx-auto">
+                    <figure class="px-10 pt-10">
+                        <img src="images/c2-assets/delivery.png" alt="Shoes" class="rounded-full p-2 border bg-white" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title">Fast Delivery </h2>
+                        <p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt</p>
+                    </div>
+                </div>
+                <div class="card bg-base-100 mx-5 lg:mx-auto shadow-xl bg-greenbackground md:mx-auto">
+                    <figure class="px-10 pt-10">
+                        <img src="images/c2-assets/healthy.png" alt="Shoes" class="rounded-full p-2 border bg-white" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title">Healthy Product</h2>
+                        <p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Popular Products -->
+        <section class="mx-auto bg-greenbackground py-20">
+            <h4 class="text-[#179800] text-3xl mb-8 mx-5 container lg:mx-auto md:mx-auto">Popular Products</h4>
+            <div class="container mx-auto">
+                <div class="grid lg:grid-cols-4 grid-cols-2 gap-3 mx-5 md:mx-0 lg:mx-0 items-center">
+                    <div class="lg:col-span-1 lg:row-span-3 col-span-2">
+                        <div class="bg-base-100 shadow-xl bg-green-400 pl-5 pr-5 pt-5 rounded-lg ">
+                            <div class="">
+                                <h2 class="card-title">30% off</h2>
+                                <p>Discover a world of treats, toys and <br> essential handpicked for</p>
+                                <button class="">Buy Now</button>
+                            </div>
+                            <figure>
+                                <img src="images/c2-assets/vegetable-offer.png" alt="Shoes" class="pl-16 w-72" />
+                            </figure>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/onion.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Onion 1 KG</small><br>
+                                <small>$39.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/tomato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Tomato 1 KG</small><br>
+                                <small>$49.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/potato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Potato 1 KG</small><br>
+                                <small>$39.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/tomato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Tomato 1 KG</small><br>
+                                <small>$49.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/tomato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Tomato 1 KG</small><br>
+                                <small>$44.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/onion.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Onion 1 KG</small><br>
+                                <small>$39.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/potato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Potato 1 KG</small><br>
+                                <small>$43.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/tomato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Tomato 1 KG</small><br>
+                                <small>$39.00</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class=" bg-white mx-auto p-2 rounded-lg w-full lg:block hidden">
+                        <div class="flex flex-row gap-2">
+                            <div class="">
+                                <img class="bg-gray-200 rounded-lg" src="images/c2-assets/tomato.png" alt="">
+                            </div>
+                            <div class="text-sm">
+                                <p><i class="fa-solid fa-star text-orange-300"><small></i> 4.5</small></p>
+                                <small>Tomato 1 KG</small><br>
+                                <small>$39.00</small>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer></footer>
+</body>
+
+</html>
